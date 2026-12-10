@@ -31,6 +31,7 @@ list_of_files = [
     "Dockerfile",
     "requirements.txt",
     "setup.py",
+    "config/config.yaml",
     "research/research.ipynb"
 ]
 

@@ -1,0 +1,34 @@
+[2026-12-10 09:33:47,422: INFO: main]: This is an info message
+[2026-12-10 10:38:36,302: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:38:36,307: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:39:04,698: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:39:04,703: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:39:05,770: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:39:05,774: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:41:11,334: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:41:11,342: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:41:11,346: INFO: common]: directory: artifacts created successfully
+[2026-12-10 10:41:11,348: INFO: common]: directory: artifacts/data_ingestion created successfully
+[2026-12-10 10:41:29,018: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:41:29,024: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:41:29,027: INFO: common]: directory: artifacts created successfully
+[2026-12-10 10:41:29,029: INFO: common]: directory: artifacts/data_ingestion created successfully
+[2026-12-10 10:42:06,599: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:42:06,605: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:42:06,609: INFO: common]: directory: artifacts created successfully
+[2026-12-10 10:42:06,611: INFO: common]: directory: artifacts/data_ingestion created successfully
+[2026-12-10 10:45:01,369: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 10:45:01,376: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 10:45:01,378: INFO: common]: directory: artifacts created successfully
+[2026-12-10 10:45:01,382: INFO: common]: directory: artifacts/data_ingestion created successfully
+[2026-12-10 10:45:35,576: INFO: 3034489332]: Data downloaded successfully: artifacts\data_ingestion\data.zip
+[2026-12-10 12:00:21,947: INFO: main]: Starting the application...
+[2026-12-10 12:00:21,947: INFO: stage_01_data_ingestion_pipeline]: Initiating data ingestion pipeline...
+[2026-12-10 12:00:21,953: INFO: common]: yaml file: config\config.yaml loaded successfully
+[2026-12-10 12:00:21,957: INFO: common]: yaml file: params.yaml loaded successfully
+[2026-12-10 12:00:21,957: INFO: common]: directory: artifacts created successfully
+[2026-12-10 12:00:21,959: INFO: common]: directory: artifacts/data_ingestion created successfully
+[2026-12-10 12:00:26,503: INFO: data_ingestion]: Data downloaded successfully: artifacts\data_ingestion\data.zip
+[2026-12-10 12:00:26,727: INFO: data_ingestion]: Dataset extracted successfully into: artifacts\data_ingestion
+[2026-12-10 12:00:26,728: INFO: stage_01_data_ingestion_pipeline]: Data ingestion pipeline completed successfully.
+[2026-12-10 12:00:26,730: INFO: main]: Application completed successfully.
